@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+	<id>tournaments</id>
+	<name>Tournaments</name>
+	<summary>Run single elimination, double elimination and round-robin tournaments</summary>
+	<description><![CDATA[Create tournament brackets and run them in Nextcloud.
+
+- Single elimination (optional third-place match), double elimination (optional grand-final reset) and round robin (one or two legs)
+- Any number of participants: byes are added automatically
+- Participants can be Nextcloud users, groups, teams or guests typed by name
+- Share a tournament with users or groups as viewer or editor, or publish a read-only link]]></description>
+	<version>0.1.1</version>
+	<licence>agpl</licence>
+	<author mail="mccarjac@proton.me">Jacob McCarthy</author>
+	<namespace>Tournaments</namespace>
+	<category>tools</category>
+	<category>organization</category>
+	<website>https://github.com/mccarjac/nextcloud-tournaments</website>
+	<bugs>https://github.com/mccarjac/nextcloud-tournaments/issues</bugs>
+	<repository type="git">https://github.com/mccarjac/nextcloud-tournaments.git</repository>
+	<screenshot>https://raw.githubusercontent.com/mccarjac/nextcloud-tournaments/main/screenshots/double-elimination.png</screenshot>
+	<screenshot>https://raw.githubusercontent.com/mccarjac/nextcloud-tournaments/main/screenshots/round-robin.png</screenshot>
+	<screenshot>https://raw.githubusercontent.com/mccarjac/nextcloud-tournaments/main/screenshots/setup.png</screenshot>
+	<dependencies>
+		<nextcloud min-version="35" max-version="35"/>
+	</dependencies>
+	<navigations>
+		<navigation>
+			<name>Tournaments</name>
+			<route>tournaments.page.index</route>
+			<icon>app.svg</icon>
+		</navigation>
+	</navigations>
+</info>

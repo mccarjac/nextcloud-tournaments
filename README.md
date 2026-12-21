@@ -1,0 +1,45 @@
+# Tournaments for Nextcloud
+
+![Double elimination bracket](screenshots/double-elimination.png)
+
+Run single elimination, double elimination and round-robin tournaments in Nextcloud 35.
+
+- Any number of participants: the field is padded to a power of two and the top seeds get the byes (elimination). In round robin, an odd field gives each participant one bye per leg.
+- Single elimination: optional third-place match.
+- Double elimination: optional grand-final reset.
+- Round robin: one or two legs. Points for a win, draw and loss are configurable. Ties are broken by point difference, then points scored, then head-to-head.
+- Participants can be Nextcloud users, groups or Teams, or typed-in guests. Groups and Teams show their members, and guest teams can list members.
+- Sharing: the owner can share with users or groups as viewers or editors. Editors can manage participants and enter results; only the owner can delete or share. Optional public read-only link.
+- Correcting an earlier result re-routes the bracket. If later results depend on it, the app asks before clearing them.
+
+## Layout
+
+- `lib/Bracket/`: pure-PHP bracket engine (`Generator`, `Engine`, `Standings`), with no Nextcloud dependencies. Tested by `tests/Unit/BracketTest.php`.
+  - The engine recomputes everything from the match graph plus the reported scores. Each match slot is filled directly (`a_init`/`b_init`) or fed by another match's winner or loser (`a_feed`/`b_feed`, e.g. `W2-1:win`). A slot with neither is a bye.
+- `lib/Service/TournamentService.php`: persistence, result cascades and sharing.
+- `lib/Controller/ApiController.php`: OCS API under `/ocs/v2.php/apps/tournaments/api/v1`. The bracket format is sent as `type`, because OCS reserves `format`.
+- `src/`: Vue 3 + `@nextcloud/vue` 9 frontend (`main.js` for the app, `public.js` for the shared-link page).
+
+## Build and deploy
+
+```sh
+./build.sh    # frontend, in a node:22 container
+docker run --rm -u $(id -u):$(id -g) -v $PWD:/app -w /app composer:2 sh -c 'composer install -q && vendor/bin/phpunit tests/Unit'
+./deploy.sh   # copies into the nextcloud container's custom_apps, reloads Apache (opcache), enables/upgrades
+```
+
+Bump `appinfo/info.xml` `<version>` when the schema changes, so `occ upgrade` runs the new migration.
+
+## Releasing to the Nextcloud App Store
+
+```sh
+./release.sh   # builds build/tournaments-<version>.tar.gz (+ .sig when the signing key exists)
+```
+
+- The signing key and certificate live outside the repo, in `~/.nextcloud/certificates/tournaments.{key,crt}` (override with `TNMT_CERT_DIR`). Never commit them.
+- When the certificate exists, `release.sh` also writes `appinfo/signature.json` (Nextcloud's code-integrity check) into the archive.
+- Upload the archive to a GitHub release, then submit its download URL and the contents of the `.sig` file at https://apps.nextcloud.com/developer/apps/releases/new.
+
+## Licence
+
+AGPL-3.0-or-later. See [COPYING](COPYING).

@@ -1,0 +1,23 @@
+{
+	"name": "mccarjac/nextcloud-tournaments",
+	"description": "Tournament brackets for Nextcloud",
+	"license": "AGPL-3.0-or-later",
+	"autoload": {
+		"psr-4": {
+			"OCA\\Tournaments\\": "lib/"
+		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"OCA\\Tournaments\\Tests\\": "tests/"
+		}
+	},
+	"require-dev": {
+		"phpunit/phpunit": "^11.5"
+	},
+	"config": {
+		"platform": {
+			"php": "8.3"
+		}
+	}
+}
