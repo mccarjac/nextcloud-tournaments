@@ -32,13 +32,22 @@ Bump `appinfo/info.xml` `<version>` when the schema changes, so `occ upgrade` ru
 
 ## Releasing to the Nextcloud App Store
 
+The signing key and certificate live outside the repo, in `~/.nextcloud/certificates/tournaments.{key,crt}` (override with `TNMT_CERT_DIR`). Never commit the key. The certificate is published in [app-certificate-requests](https://github.com/nextcloud/app-certificate-requests/tree/master/tournaments).
+
+Once, before the first release, register the app at https://apps.nextcloud.com/developer/apps/new?app_id=tournaments. The form asks for a signature over the app ID:
+
 ```sh
-./release.sh   # builds build/tournaments-<version>.tar.gz (+ .sig when the signing key exists)
+echo -n "tournaments" | openssl dgst -sha512 -sign ~/.nextcloud/certificates/tournaments.key | openssl base64
 ```
 
-- The signing key and certificate live outside the repo, in `~/.nextcloud/certificates/tournaments.{key,crt}` (override with `TNMT_CERT_DIR`). Never commit them.
-- When the certificate exists, `release.sh` also writes `appinfo/signature.json` (Nextcloud's code-integrity check) into the archive.
-- Upload the archive to a GitHub release, then submit its download URL and the contents of the `.sig` file at https://apps.nextcloud.com/developer/apps/releases/new.
+For each release:
+
+1. Set the version in `appinfo/info.xml`, `package.json` and `package-lock.json`, and add a matching `## x.y.z – date` section to `CHANGELOG.md`. `deploy.sh` bumps the version on every run, so check it before releasing. Commit to `main`.
+2. Run `./release.sh`. It writes `build/tournaments-<version>.tar.gz` and its `.sig`. When the certificate exists, it also adds `appinfo/signature.json` (Nextcloud's code-integrity check) to the archive.
+3. Create a GitHub release tagged `v<version>` and attach the `.tar.gz`. GitHub's automatic source archives don't have the layout the store needs.
+4. Submit the attached archive's download URL and the contents of the `.sig` file at https://apps.nextcloud.com/developer/apps/releases/new.
+
+Don't rebuild or replace the archive after signing it: the signature only matches that exact file.
 
 ## Licence
 

@@ -17,7 +17,7 @@ VERSION=$(sed -n 's|.*<version>\(.*\)</version>.*|\1|p' appinfo/info.xml)
 ./build.sh
 
 rm -rf build && mkdir -p build/$APP
-cp -r appinfo lib templates img js css COPYING README.md build/$APP/
+cp -r appinfo lib templates img js css COPYING README.md CHANGELOG.md build/$APP/
 # Source maps and license sidecars are not needed at runtime.
 find build/$APP/js -name '*.map' -delete
 

@@ -11,7 +11,7 @@
 - Participants can be Nextcloud users, groups, teams or guests typed by name
 - Share a tournament with users or groups as viewer or editor, or publish a read-only link]]></description>
 	<version>0.1.1</version>
-	<licence>agpl</licence>
+	<licence>AGPL-3.0-or-later</licence>
 	<author mail="mccarjac@proton.me">Jacob McCarthy</author>
 	<namespace>Tournaments</namespace>
 	<category>tools</category>
