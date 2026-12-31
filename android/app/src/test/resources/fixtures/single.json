@@ -1,0 +1,255 @@
+{
+ "tournament": {
+  "id": 2,
+  "name": "Spring cornhole cup",
+  "description": "",
+  "format": "single",
+  "status": "running",
+  "options": {
+   "third_place": true,
+   "grand_final_reset": true,
+   "rr_legs": 1,
+   "points": {
+    "win": 3,
+    "draw": 1,
+    "loss": 0
+   }
+  },
+  "owner": "admin",
+  "ownerName": "admin",
+  "permission": "owner",
+  "updatedAt": 1798687826,
+  "publicToken": null
+ },
+ "participants": [
+  {
+   "id": 1,
+   "kind": "user",
+   "ref": "alice",
+   "displayName": "Alice",
+   "seed": 1,
+   "members": []
+  },
+  {
+   "id": 2,
+   "kind": "guest",
+   "ref": null,
+   "displayName": "Falcons",
+   "seed": 2,
+   "members": []
+  },
+  {
+   "id": 3,
+   "kind": "guest",
+   "ref": null,
+   "displayName": "Otters",
+   "seed": 3,
+   "members": [
+    "Kim",
+    "Lee"
+   ]
+  },
+  {
+   "id": 4,
+   "kind": "guest",
+   "ref": null,
+   "displayName": "Night Shift",
+   "seed": 4,
+   "members": []
+  },
+  {
+   "id": 5,
+   "kind": "guest",
+   "ref": null,
+   "displayName": "Maple Street",
+   "seed": 5,
+   "members": []
+  },
+  {
+   "id": 6,
+   "kind": "guest",
+   "ref": null,
+   "displayName": "The Regulars",
+   "seed": 6,
+   "members": []
+  }
+ ],
+ "matches": [
+  {
+   "id": 1,
+   "key": "W1-1",
+   "bracket": "W",
+   "round": 1,
+   "position": 1,
+   "status": "bye",
+   "a": 1,
+   "b": null,
+   "aEmpty": false,
+   "bEmpty": true,
+   "scoreA": null,
+   "scoreB": null,
+   "winner": 1,
+   "aFrom": null,
+   "bFrom": null
+  },
+  {
+   "id": 2,
+   "key": "W1-2",
+   "bracket": "W",
+   "round": 1,
+   "position": 2,
+   "status": "ready",
+   "a": 4,
+   "b": 5,
+   "aEmpty": false,
+   "bEmpty": false,
+   "scoreA": null,
+   "scoreB": null,
+   "winner": null,
+   "aFrom": null,
+   "bFrom": null
+  },
+  {
+   "id": 3,
+   "key": "W1-3",
+   "bracket": "W",
+   "round": 1,
+   "position": 3,
+   "status": "bye",
+   "a": 2,
+   "b": null,
+   "aEmpty": false,
+   "bEmpty": true,
+   "scoreA": null,
+   "scoreB": null,
+   "winner": 2,
+   "aFrom": null,
+   "bFrom": null
+  },
+  {
+   "id": 4,
+   "key": "W1-4",
+   "bracket": "W",
+   "round": 1,
+   "position": 4,
+   "status": "ready",
+   "a": 3,
+   "b": 6,
+   "aEmpty": false,
+   "bEmpty": false,
+   "scoreA": null,
+   "scoreB": null,
+   "winner": null,
+   "aFrom": null,
+   "bFrom": null
+  },
+  {
+   "id": 5,
+   "key": "W2-1",
+   "bracket": "W",
+   "round": 2,
+   "position": 1,
+   "status": "pending",
+   "a": 1,
+   "b": null,
+   "aEmpty": false,
+   "bEmpty": false,
+   "scoreA": null,
+   "scoreB": null,
+   "winner": null,
+   "aFrom": "W1-1:win",
+   "bFrom": "W1-2:win"
+  },
+  {
+   "id": 6,
+   "key": "W2-2",
+   "bracket": "W",
+   "round": 2,
+   "position": 2,
+   "status": "pending",
+   "a": 2,
+   "b": null,
+   "aEmpty": false,
+   "bEmpty": false,
+   "scoreA": null,
+   "scoreB": null,
+   "winner": null,
+   "aFrom": "W1-3:win",
+   "bFrom": "W1-4:win"
+  },
+  {
+   "id": 7,
+   "key": "P3",
+   "bracket": "P3",
+   "round": 1,
+   "position": 1,
+   "status": "pending",
+   "a": null,
+   "b": null,
+   "aEmpty": false,
+   "bEmpty": false,
+   "scoreA": null,
+   "scoreB": null,
+   "winner": null,
+   "aFrom": "W2-1:lose",
+   "bFrom": "W2-2:lose"
+  },
+  {
+   "id": 8,
+   "key": "W3-1",
+   "bracket": "W",
+   "round": 3,
+   "position": 1,
+   "status": "pending",
+   "a": null,
+   "b": null,
+   "aEmpty": false,
+   "bEmpty": false,
+   "scoreA": null,
+   "scoreB": null,
+   "winner": null,
+   "aFrom": "W2-1:win",
+   "bFrom": "W2-2:win"
+  }
+ ],
+ "standings": [
+  {
+   "id": 1,
+   "rank": null,
+   "wins": 0,
+   "losses": 0
+  },
+  {
+   "id": 2,
+   "rank": null,
+   "wins": 0,
+   "losses": 0
+  },
+  {
+   "id": 3,
+   "rank": null,
+   "wins": 0,
+   "losses": 0
+  },
+  {
+   "id": 4,
+   "rank": null,
+   "wins": 0,
+   "losses": 0
+  },
+  {
+   "id": 5,
+   "rank": null,
+   "wins": 0,
+   "losses": 0
+  },
+  {
+   "id": 6,
+   "rank": null,
+   "wins": 0,
+   "losses": 0
+  }
+ ],
+ "champion": null,
+ "shares": []
+}
