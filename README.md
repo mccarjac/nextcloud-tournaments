@@ -27,6 +27,7 @@ Run single elimination, double elimination and round-robin tournaments in Nextcl
 - `lib/Service/TournamentService.php`: persistence, result cascades and sharing.
 - `lib/Controller/ApiController.php`: OCS API under `/ocs/v2.php/apps/tournaments/api/v1`. The bracket format is sent as `type`, because OCS reserves `format`.
 - `src/`: Vue 3 + `@nextcloud/vue` 9 frontend (`main.js` for the app, `public.js` for the shared-link page).
+- `android/`: native Android app for this API. See [android/README.md](android/README.md).
 
 ## Build and deploy
 

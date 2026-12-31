@@ -1,0 +1,396 @@
+{
+ "tournament": {
+  "id": 3,
+  "name": "Summer doubles",
+  "description": "",
+  "format": "double",
+  "status": "running",
+  "options": {
+   "third_place": false,
+   "grand_final_reset": true,
+   "rr_legs": 1,
+   "points": {
+    "win": 3,
+    "draw": 1,
+    "loss": 0
+   }
+  },
+  "owner": "admin",
+  "ownerName": "admin",
+  "permission": "owner",
+  "updatedAt": 1798687830,
+  "publicToken": "ExampleToken"
+ },
+ "participants": [
+  {
+   "id": 7,
+   "kind": "user",
+   "ref": "alice",
+   "displayName": "Alice",
+   "seed": 1,
+   "members": []
+  },
+  {
+   "id": 8,
+   "kind": "guest",
+   "ref": null,
+   "displayName": "Falcons",
+   "seed": 2,
+   "members": []
+  },
+  {
+   "id": 9,
+   "kind": "guest",
+   "ref": null,
+   "displayName": "Otters",
+   "seed": 3,
+   "members": [
+    "Kim",
+    "Lee"
+   ]
+  },
+  {
+   "id": 10,
+   "kind": "guest",
+   "ref": null,
+   "displayName": "Night Shift",
+   "seed": 4,
+   "members": []
+  },
+  {
+   "id": 11,
+   "kind": "guest",
+   "ref": null,
+   "displayName": "Maple Street",
+   "seed": 5,
+   "members": []
+  },
+  {
+   "id": 12,
+   "kind": "guest",
+   "ref": null,
+   "displayName": "The Regulars",
+   "seed": 6,
+   "members": []
+  },
+  {
+   "id": 13,
+   "kind": "guest",
+   "ref": null,
+   "displayName": "Corner Pocket",
+   "seed": 7,
+   "members": []
+  }
+ ],
+ "matches": [
+  {
+   "id": 9,
+   "key": "W1-1",
+   "bracket": "W",
+   "round": 1,
+   "position": 1,
+   "status": "bye",
+   "a": 7,
+   "b": null,
+   "aEmpty": false,
+   "bEmpty": true,
+   "scoreA": null,
+   "scoreB": null,
+   "winner": 7,
+   "aFrom": null,
+   "bFrom": null
+  },
+  {
+   "id": 10,
+   "key": "W1-2",
+   "bracket": "W",
+   "round": 1,
+   "position": 2,
+   "status": "done",
+   "a": 10,
+   "b": 11,
+   "aEmpty": false,
+   "bEmpty": false,
+   "scoreA": 4,
+   "scoreB": 1,
+   "winner": 10,
+   "aFrom": null,
+   "bFrom": null
+  },
+  {
+   "id": 11,
+   "key": "W1-3",
+   "bracket": "W",
+   "round": 1,
+   "position": 3,
+   "status": "done",
+   "a": 8,
+   "b": 13,
+   "aEmpty": false,
+   "bEmpty": false,
+   "scoreA": 5,
+   "scoreB": 2,
+   "winner": 8,
+   "aFrom": null,
+   "bFrom": null
+  },
+  {
+   "id": 12,
+   "key": "W1-4",
+   "bracket": "W",
+   "round": 1,
+   "position": 4,
+   "status": "done",
+   "a": 9,
+   "b": 12,
+   "aEmpty": false,
+   "bEmpty": false,
+   "scoreA": 6,
+   "scoreB": 0,
+   "winner": 9,
+   "aFrom": null,
+   "bFrom": null
+  },
+  {
+   "id": 13,
+   "key": "L1-1",
+   "bracket": "L",
+   "round": 1,
+   "position": 1,
+   "status": "bye",
+   "a": null,
+   "b": 11,
+   "aEmpty": true,
+   "bEmpty": false,
+   "scoreA": null,
+   "scoreB": null,
+   "winner": 11,
+   "aFrom": "W1-1:lose",
+   "bFrom": "W1-2:lose"
+  },
+  {
+   "id": 14,
+   "key": "L1-2",
+   "bracket": "L",
+   "round": 1,
+   "position": 2,
+   "status": "done",
+   "a": 13,
+   "b": 12,
+   "aEmpty": false,
+   "bEmpty": false,
+   "scoreA": 3,
+   "scoreB": 1,
+   "winner": 13,
+   "aFrom": "W1-3:lose",
+   "bFrom": "W1-4:lose"
+  },
+  {
+   "id": 15,
+   "key": "W2-1",
+   "bracket": "W",
+   "round": 2,
+   "position": 1,
+   "status": "done",
+   "a": 7,
+   "b": 10,
+   "aEmpty": false,
+   "bEmpty": false,
+   "scoreA": 4,
+   "scoreB": 2,
+   "winner": 7,
+   "aFrom": "W1-1:win",
+   "bFrom": "W1-2:win"
+  },
+  {
+   "id": 16,
+   "key": "W2-2",
+   "bracket": "W",
+   "round": 2,
+   "position": 2,
+   "status": "ready",
+   "a": 8,
+   "b": 9,
+   "aEmpty": false,
+   "bEmpty": false,
+   "scoreA": null,
+   "scoreB": null,
+   "winner": null,
+   "aFrom": "W1-3:win",
+   "bFrom": "W1-4:win"
+  },
+  {
+   "id": 17,
+   "key": "L2-1",
+   "bracket": "L",
+   "round": 2,
+   "position": 1,
+   "status": "pending",
+   "a": 11,
+   "b": null,
+   "aEmpty": false,
+   "bEmpty": false,
+   "scoreA": null,
+   "scoreB": null,
+   "winner": null,
+   "aFrom": "L1-1:win",
+   "bFrom": "W2-2:lose"
+  },
+  {
+   "id": 18,
+   "key": "L2-2",
+   "bracket": "L",
+   "round": 2,
+   "position": 2,
+   "status": "ready",
+   "a": 13,
+   "b": 10,
+   "aEmpty": false,
+   "bEmpty": false,
+   "scoreA": null,
+   "scoreB": null,
+   "winner": null,
+   "aFrom": "L1-2:win",
+   "bFrom": "W2-1:lose"
+  },
+  {
+   "id": 19,
+   "key": "L3-1",
+   "bracket": "L",
+   "round": 3,
+   "position": 1,
+   "status": "pending",
+   "a": null,
+   "b": null,
+   "aEmpty": false,
+   "bEmpty": false,
+   "scoreA": null,
+   "scoreB": null,
+   "winner": null,
+   "aFrom": "L2-1:win",
+   "bFrom": "L2-2:win"
+  },
+  {
+   "id": 20,
+   "key": "W3-1",
+   "bracket": "W",
+   "round": 3,
+   "position": 1,
+   "status": "pending",
+   "a": 7,
+   "b": null,
+   "aEmpty": false,
+   "bEmpty": false,
+   "scoreA": null,
+   "scoreB": null,
+   "winner": null,
+   "aFrom": "W2-1:win",
+   "bFrom": "W2-2:win"
+  },
+  {
+   "id": 21,
+   "key": "L4-1",
+   "bracket": "L",
+   "round": 4,
+   "position": 1,
+   "status": "pending",
+   "a": null,
+   "b": null,
+   "aEmpty": false,
+   "bEmpty": false,
+   "scoreA": null,
+   "scoreB": null,
+   "winner": null,
+   "aFrom": "L3-1:win",
+   "bFrom": "W3-1:lose"
+  },
+  {
+   "id": 22,
+   "key": "GF",
+   "bracket": "GF",
+   "round": 1,
+   "position": 1,
+   "status": "pending",
+   "a": null,
+   "b": null,
+   "aEmpty": false,
+   "bEmpty": false,
+   "scoreA": null,
+   "scoreB": null,
+   "winner": null,
+   "aFrom": "W3-1:win",
+   "bFrom": "L4-1:win"
+  },
+  {
+   "id": 23,
+   "key": "GF2",
+   "bracket": "GF2",
+   "round": 1,
+   "position": 1,
+   "status": "pending",
+   "a": null,
+   "b": null,
+   "aEmpty": false,
+   "bEmpty": false,
+   "scoreA": null,
+   "scoreB": null,
+   "winner": null,
+   "aFrom": "GF:reset",
+   "bFrom": "GF:reset"
+  }
+ ],
+ "standings": [
+  {
+   "id": 7,
+   "rank": null,
+   "wins": 1,
+   "losses": 0
+  },
+  {
+   "id": 8,
+   "rank": null,
+   "wins": 1,
+   "losses": 0
+  },
+  {
+   "id": 9,
+   "rank": null,
+   "wins": 1,
+   "losses": 0
+  },
+  {
+   "id": 10,
+   "rank": null,
+   "wins": 1,
+   "losses": 1
+  },
+  {
+   "id": 11,
+   "rank": null,
+   "wins": 0,
+   "losses": 1
+  },
+  {
+   "id": 13,
+   "rank": null,
+   "wins": 1,
+   "losses": 1
+  },
+  {
+   "id": 12,
+   "rank": 7,
+   "wins": 0,
+   "losses": 2
+  }
+ ],
+ "champion": null,
+ "shares": [
+  {
+   "id": 1,
+   "type": "group",
+   "with": "crew",
+   "displayName": "crew",
+   "permission": "edit"
+  }
+ ]
+}

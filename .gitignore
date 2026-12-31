@@ -6,3 +6,11 @@ css/
 build/
 *.key
 *.csr
+
+# Android app
+.gradle/
+.kotlin/
+local.properties
+*.jks
+*.keystore
+keystore.properties

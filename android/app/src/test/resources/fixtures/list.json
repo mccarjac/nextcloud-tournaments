@@ -1,0 +1,32 @@
+[
+ {
+  "id": 4,
+  "name": "Office league",
+  "format": "round_robin",
+  "status": "finished",
+  "owner": "admin",
+  "ownerName": "admin",
+  "permission": "owner",
+  "updatedAt": 1798687834
+ },
+ {
+  "id": 3,
+  "name": "Summer doubles",
+  "format": "double",
+  "status": "running",
+  "owner": "admin",
+  "ownerName": "admin",
+  "permission": "owner",
+  "updatedAt": 1798687830
+ },
+ {
+  "id": 2,
+  "name": "Spring cornhole cup",
+  "format": "single",
+  "status": "running",
+  "owner": "admin",
+  "ownerName": "admin",
+  "permission": "owner",
+  "updatedAt": 1798687826
+ }
+]

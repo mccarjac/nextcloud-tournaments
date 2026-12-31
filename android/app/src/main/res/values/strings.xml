@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tournaments for Nextcloud</string>
+
+    <!-- General -->
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="change">Change</string>
+    <string name="close">Close</string>
+    <string name="copy">Copy</string>
+    <string name="delete">Delete</string>
+    <string name="done">Done</string>
+    <string name="more">More options</string>
+    <string name="name">Name</string>
+    <string name="save">Save</string>
+    <string name="try_again">Try again</string>
+
+    <!-- Errors -->
+    <string name="error_generic">Something went wrong. Try again.</string>
+    <string name="error_network">Can\'t reach the server. Check your connection.</string>
+    <string name="error_signed_out">You\'re signed out of this server. Sign in again.</string>
+    <string name="error_app_missing">The Tournaments app isn\'t installed on this server. Ask its administrator to add it.</string>
+    <string name="error_not_found">This tournament was deleted or is no longer shared with you.</string>
+    <string name="error_maintenance">The server is in maintenance mode. Try again later.</string>
+    <string name="banner_offline">Offline.</string>
+    <string name="banner_signed_out">Signed out.</string>
+    <string name="just_now">just now</string>
+    <string name="banner_updated">Last updated: %1$s</string>
+
+    <!-- Signing in and accounts -->
+    <string name="sign_in">Sign in</string>
+    <string name="sign_in_intro">Enter your Nextcloud address. You\'ll approve access in your browser.</string>
+    <string name="server_address">Server address</string>
+    <string name="connecting">Connecting…</string>
+    <string name="sign_in_waiting">Finish signing in to %1$s in your browser, then come back here.</string>
+    <string name="sign_in_reopen">Open browser again</string>
+    <string name="sign_in_no_browser">No browser found. Install one to sign in.</string>
+    <string name="sign_in_bad_address">That isn\'t a valid address.</string>
+    <string name="sign_in_unreachable">Can\'t reach that server. Check the address and your connection.</string>
+    <string name="sign_in_certificate">The server\'s security certificate isn\'t trusted by this device.</string>
+    <string name="sign_in_not_nextcloud">There\'s no working Nextcloud at that address.</string>
+    <string name="sign_in_insecure_redirect">The server switched to an unencrypted connection, so sign-in was stopped.</string>
+    <string name="sign_in_expired">The sign-in wasn\'t approved in time. Try again.</string>
+    <string name="insecure_title">Connect without encryption?</string>
+    <string name="insecure_text">Anyone on the network between you and %1$s could read your password and data. Use https:// if the server supports it.</string>
+    <string name="insecure_confirm">Connect anyway</string>
+    <string name="accounts">Accounts</string>
+    <string name="active_account">Current account</string>
+    <string name="add_account">Add account</string>
+    <string name="sign_out">Sign out</string>
+    <string name="sign_out_title">Sign out?</string>
+    <string name="sign_out_text">%1$s on %2$s will be removed from this device, with its offline copy. Your tournaments stay on the server.</string>
+    <string name="sign_out_not_revoked">Signed out here, but the server couldn\'t be reached. Remove this device in your Nextcloud security settings.</string>
+
+    <!-- List -->
+    <string name="tournaments">Tournaments</string>
+    <string name="new_tournament">New tournament</string>
+    <string name="mine">My tournaments</string>
+    <string name="shared_with_me">Shared with me</string>
+    <string name="list_failed">Couldn\'t load tournaments</string>
+    <string name="list_empty">No tournaments yet</string>
+    <string name="list_empty_text">Tournaments you create or that others share with you appear here.</string>
+    <string name="none_selected">No tournament selected</string>
+    <string name="none_selected_text">Create a tournament or pick one from the list.</string>
+    <string name="status_draft">Draft</string>
+    <string name="status_running">In progress</string>
+    <string name="status_finished">Finished</string>
+    <string name="format_single">Single elimination</string>
+    <string name="format_double">Double elimination</string>
+    <string name="format_round_robin">Round robin</string>
+
+    <!-- Create and edit -->
+    <string name="create">Create</string>
+    <string name="edit_details">Edit details</string>
+    <string name="description">Description (optional)</string>
+    <string name="format">Format</string>
+    <string name="options">Options</string>
+    <string name="option_third_place">Play a third-place match</string>
+    <string name="option_reset">Grand-final reset: if the losers-bracket finalist wins, play a deciding match</string>
+    <string name="option_two_legs">Double round robin (everyone meets twice)</string>
+    <string name="points_win">Win</string>
+    <string name="points_draw">Draw</string>
+    <string name="points_loss">Loss</string>
+    <string name="hint_byes">Any number of participants works: the top seeds get byes when the field is not a power of two.</string>
+    <string name="hint_odd">With an odd number of participants, one sits out (a bye) each round.</string>
+
+    <!-- Tournament -->
+    <string name="load_failed">Couldn\'t load the tournament</string>
+    <string name="deleted">Tournament deleted</string>
+    <plurals name="participants">
+        <item quantity="one">%1$d participant</item>
+        <item quantity="other">%1$d participants</item>
+    </plurals>
+    <string name="champion">Champion: %1$s</string>
+    <string name="back_to_draft">Back to draft</string>
+    <string name="reset_title">Back to draft?</string>
+    <string name="reset_text">All matches and results will be deleted so you can change participants or options.</string>
+    <string name="reset_confirm">Delete results</string>
+    <string name="delete_tournament">Delete tournament</string>
+    <string name="delete_title">Delete tournament?</string>
+    <string name="delete_text">%1$s and all its results will be deleted.</string>
+    <string name="not_started">This tournament has not started yet.</string>
+    <string name="start">Start tournament</string>
+    <string name="start_needs_two">Add at least 2 participants first.</string>
+    <string name="summary_third_place">With a third-place match</string>
+    <string name="summary_no_third_place">No third-place match</string>
+    <string name="summary_reset">With a grand-final reset</string>
+    <string name="summary_no_reset">No grand-final reset</string>
+    <string name="summary_one_leg">Everyone meets once</string>
+    <string name="summary_two_legs">Everyone meets twice</string>
+    <string name="summary_points">Points: win %1$d, draw %2$d, loss %3$d</string>
+
+    <!-- Participants -->
+    <string name="participant">Participant</string>
+    <string name="participants">Participants</string>
+    <string name="participants_and_seeding">Participants and seeding</string>
+    <string name="seeding_hint">Seed 1 is the favourite. Top seeds get byes and meet late.</string>
+    <string name="no_participants">No participants yet.</string>
+    <string name="add_participants">Add participants</string>
+    <string name="participant_search">User, group, team or guest name</string>
+    <string name="add_guest">Add “%1$s” as a guest</string>
+    <string name="add_guest_team">Add a guest team with members</string>
+    <string name="members">Members</string>
+    <string name="members_hint">Separate names with commas</string>
+    <string name="shuffle">Shuffle seeds</string>
+    <string name="rename">Rename</string>
+    <string name="move_up">Move up</string>
+    <string name="move_down">Move down</string>
+    <string name="remove">Remove</string>
+    <string name="kind_user">User</string>
+    <string name="kind_group">Group</string>
+    <string name="kind_team">Team</string>
+    <string name="kind_guest">Guest</string>
+
+    <!-- Bracket and schedule -->
+    <string name="bracket">Bracket</string>
+    <string name="schedule">Schedule</string>
+    <string name="winners_bracket">Winners bracket</string>
+    <string name="losers_bracket">Losers bracket</string>
+    <string name="third_place">Third place</string>
+    <string name="third_place_match">Third-place match</string>
+    <string name="grand_final">Grand final</string>
+    <string name="deciding_match">Deciding match</string>
+    <string name="round">Round %1$d</string>
+    <string name="quarterfinals">Quarterfinals</string>
+    <string name="semifinals">Semifinals</string>
+    <string name="final_round">Final</string>
+    <string name="winners_final">Winners final</string>
+    <string name="losers_final">Losers final</string>
+    <string name="round_done">All results are in</string>
+    <string name="sits_out">%1$s sits out this round</string>
+    <string name="winner_of">Winner of %1$d</string>
+    <string name="loser_of">Loser of %1$d</string>
+    <string name="bye">Bye</string>
+    <string name="if_needed">If needed</string>
+    <string name="to_be_decided">To be decided</string>
+    <string name="winner_is">Winner: %1$s</string>
+
+    <!-- Results -->
+    <string name="match_result">Match result</string>
+    <string name="score_of">Score of %1$s</string>
+    <string name="less">Lower the score of %1$s</string>
+    <string name="more_points">Raise the score of %1$s</string>
+    <string name="needs_winner">Elimination matches need a winner.</string>
+    <string name="clear_result">Clear result</string>
+    <string name="clear_with_later">Clear this and later results</string>
+    <string name="save_with_later">Save and clear later results</string>
+    <plurals name="conflict">
+        <item quantity="one">The result of %1$d later match depends on this one and will be cleared.</item>
+        <item quantity="other">Results of %1$d later matches depend on this one and will be cleared.</item>
+    </plurals>
+
+    <!-- Standings -->
+    <string name="standings">Standings</string>
+    <string name="rank">Rank %1$d</string>
+    <string name="still_in">still in</string>
+    <string name="wins">Wins</string>
+    <string name="losses">Losses</string>
+    <string name="played">Played</string>
+    <string name="won">Won</string>
+    <string name="drawn">Drawn</string>
+    <string name="lost">Lost</string>
+    <string name="points_scored">Points scored</string>
+    <string name="points_conceded">Points conceded</string>
+    <string name="point_difference">Point difference</string>
+    <string name="points">Points</string>
+    <string name="col_played">P</string>
+    <string name="col_won">W</string>
+    <string name="col_drawn">D</string>
+    <string name="col_lost">L</string>
+    <string name="col_for">For</string>
+    <string name="col_against">Ag.</string>
+    <string name="col_diff">+/−</string>
+    <string name="col_points">Pts</string>
+    <string name="tiebreak_hint">Ties are broken by point difference, then points scored, then head-to-head results.</string>
+
+    <!-- Sharing -->
+    <string name="share">Share</string>
+    <string name="people_and_groups">People and groups</string>
+    <string name="people_hint">Viewers can follow the tournament. Editors can also manage participants and enter results.</string>
+    <string name="share_search">Share with a user or group</string>
+    <string name="can_view">Can view</string>
+    <string name="can_edit">Can edit</string>
+    <string name="stop_sharing">Stop sharing</string>
+    <string name="public_link">Public link</string>
+    <string name="public_link_hint">Anyone with the link can see the bracket and standings without logging in. They cannot change anything.</string>
+    <string name="send_link">Send link</string>
+    <string name="create_link">Create public link</string>
+    <string name="remove_link">Remove public link</string>
+</resources>

@@ -1,0 +1,81 @@
+{
+ "tournament": {
+  "id": 2,
+  "name": "Spring cornhole cup",
+  "description": "",
+  "format": "single",
+  "status": "draft",
+  "options": {
+   "third_place": true,
+   "grand_final_reset": true,
+   "rr_legs": 1,
+   "points": {
+    "win": 3,
+    "draw": 1,
+    "loss": 0
+   }
+  },
+  "owner": "admin",
+  "ownerName": "admin",
+  "permission": "owner",
+  "updatedAt": 1798687826,
+  "publicToken": null
+ },
+ "participants": [
+  {
+   "id": 1,
+   "kind": "user",
+   "ref": "alice",
+   "displayName": "Alice",
+   "seed": 1,
+   "members": []
+  },
+  {
+   "id": 2,
+   "kind": "guest",
+   "ref": null,
+   "displayName": "Falcons",
+   "seed": 2,
+   "members": []
+  },
+  {
+   "id": 3,
+   "kind": "guest",
+   "ref": null,
+   "displayName": "Otters",
+   "seed": 3,
+   "members": [
+    "Kim",
+    "Lee"
+   ]
+  },
+  {
+   "id": 4,
+   "kind": "guest",
+   "ref": null,
+   "displayName": "Night Shift",
+   "seed": 4,
+   "members": []
+  },
+  {
+   "id": 5,
+   "kind": "guest",
+   "ref": null,
+   "displayName": "Maple Street",
+   "seed": 5,
+   "members": []
+  },
+  {
+   "id": 6,
+   "kind": "guest",
+   "ref": null,
+   "displayName": "The Regulars",
+   "seed": 6,
+   "members": []
+  }
+ ],
+ "matches": [],
+ "standings": [],
+ "champion": null,
+ "shares": []
+}
