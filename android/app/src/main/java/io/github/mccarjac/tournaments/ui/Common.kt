@@ -1,8 +1,11 @@
 package io.github.mccarjac.tournaments.ui
 
+import android.content.ActivityNotFoundException
+import android.content.Context
 import android.text.format.DateUtils
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
+import androidx.browser.customtabs.CustomTabsIntent
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -30,6 +33,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.core.net.toUri
 import io.github.mccarjac.tournaments.R
 import io.github.mccarjac.tournaments.api.ApiException
 import io.github.mccarjac.tournaments.api.DirectoryEntry
@@ -210,4 +214,12 @@ fun rememberDirectorySearch(repository: TournamentRepository, query: String, tea
         }
     }
     return state
+}
+
+/** False if the device has no browser. */
+fun Context.openInBrowser(url: String): Boolean = try {
+    CustomTabsIntent.Builder().build().launchUrl(this, url.toUri())
+    true
+} catch (_: ActivityNotFoundException) {
+    false
 }

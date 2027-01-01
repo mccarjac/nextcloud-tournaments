@@ -1,8 +1,5 @@
 package io.github.mccarjac.tournaments.ui
 
-import android.content.ActivityNotFoundException
-import android.content.Context
-import androidx.browser.customtabs.CustomTabsIntent
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -42,7 +39,6 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import androidx.core.net.toUri
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -256,11 +252,4 @@ fun SignInScreen(graph: AppGraph, initialAddress: String, onBack: (() -> Unit)?,
             onConfirm = { model.startInsecure(it) },
         )
     }
-}
-
-private fun Context.openInBrowser(url: String): Boolean = try {
-    CustomTabsIntent.Builder().build().launchUrl(this, url.toUri())
-    true
-} catch (_: ActivityNotFoundException) {
-    false
 }

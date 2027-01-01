@@ -36,7 +36,7 @@ import io.github.mccarjac.tournaments.auth.Account
 import kotlinx.coroutines.launch
 
 /** Full-screen steps on top of the list and tournament. */
-private enum class Overlay { NONE, CREATE, EDIT, ADD_PARTICIPANTS, SHARE }
+private enum class Overlay { NONE, CREATE, EDIT, ADD_PARTICIPANTS, SHARE, SUPPORT }
 
 @Composable
 fun AppRoot(graph: AppGraph, onSignedIn: () -> Unit = {}) {
@@ -116,6 +116,10 @@ private fun AccountScreen(graph: AppGraph, account: Account, onSignIn: (String) 
         Overlay.EDIT -> detailModel?.let { EditScreen(it, closeOverlay) }
         Overlay.ADD_PARTICIPANTS -> detailModel?.let { AddParticipantsScreen(it, closeOverlay) }
         Overlay.SHARE -> detailModel?.let { ShareScreen(it, account.server, closeOverlay) }
+        Overlay.SUPPORT -> SupportScreen(
+            onNoBrowser = { graph.messages.trySend(UiText.Res(R.string.no_browser)) },
+            onClose = closeOverlay,
+        )
         Overlay.NONE -> BoxWithConstraints(Modifier.fillMaxSize()) {
             val twoPane = maxWidth >= 840.dp
             val list = @Composable { modifier: Modifier ->
@@ -125,6 +129,7 @@ private fun AccountScreen(graph: AppGraph, account: Account, onSignIn: (String) 
                     selectedId = selected.takeIf { twoPane },
                     onOpen = { selected = it },
                     onCreate = { overlay = Overlay.CREATE },
+                    onSupport = { overlay = Overlay.SUPPORT },
                     onAddAccount = { onSignIn("") },
                     onSignInAgain = signInAgain,
                     onSignOut = {
