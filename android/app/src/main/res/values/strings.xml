@@ -207,4 +207,9 @@
     <string name="send_link">Send link</string>
     <string name="create_link">Create public link</string>
     <string name="remove_link">Remove public link</string>
+
+    <!-- Support -->
+    <string name="support">Support the project</string>
+    <string name="support_text">Tournaments is free and open source. If you find it useful, you can support its development.</string>
+    <string name="no_browser">No browser found. Install one to open this link.</string>
 </resources>

@@ -115,6 +115,7 @@ fun ListPane(
     selectedId: Long?,
     onOpen: (Long) -> Unit,
     onCreate: () -> Unit,
+    onSupport: () -> Unit,
     onAddAccount: () -> Unit,
     onSignInAgain: () -> Unit,
     onSignOut: () -> Unit,
@@ -140,7 +141,10 @@ fun ListPane(
         topBar = {
             TopAppBar(
                 title = { Text(stringResource(R.string.tournaments)) },
-                actions = { AccountMenu(accounts, onAddAccount, onSignOut) },
+                actions = {
+                    IconAction(R.drawable.ic_heart, R.string.support, onClick = onSupport)
+                    AccountMenu(accounts, onAddAccount, onSignOut)
+                },
             )
         },
         floatingActionButton = {

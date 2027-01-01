@@ -2,6 +2,12 @@
 
 The format is based on [Keep a Changelog](https://keepachangelog.com). The App Store shows the section matching the `<version>` in `appinfo/info.xml`.
 
+## Unreleased
+
+### Added
+
+- A "Support the project" page with links to support development, in the web app and the Android app
+
 ## 0.1.1 – 2026-12-23
 
 First public release, for Nextcloud 35.

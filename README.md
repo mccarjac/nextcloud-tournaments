@@ -1,3 +1,4 @@
+<!-- Keep these links in step with src/supportLinks.js and android/…/ui/SupportScreen.kt. -->
 **Support the Project:**
 
 [![Support on Patreon](https://img.shields.io/badge/Support-Patreon-orange.svg)](https://www.patreon.com/cw/MugatuCreations)

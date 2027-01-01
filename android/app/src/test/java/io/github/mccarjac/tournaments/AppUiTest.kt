@@ -354,6 +354,22 @@ class AppUiTest {
     }
 
     @Test
+    fun `support links open in the browser`() {
+        launch()
+        waitForText("Office league")
+        compose.onNodeWithContentDescription("Support the project").performClick()
+        for (name in listOf("Patreon", "Buy Me a Coffee", "PayPal", "Venmo", "Cash App")) {
+            compose.onNodeWithText(name).assertIsDisplayed()
+        }
+        shot("support")
+        compose.onNodeWithText("Cash App").performClick()
+        val intent: Intent = shadowOf(compose.activity).nextStartedActivity
+        assertEquals("https://cash.app/\$mccarjac", intent.dataString)
+        compose.onNodeWithContentDescription("Back").performClick()
+        compose.onNodeWithText("My tournaments").assertIsDisplayed()
+    }
+
+    @Test
     fun `dark bracket`() {
         open("Spring cornhole cup", dark = true)
         shot("single_dark")
